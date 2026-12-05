@@ -1,0 +1,682 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-29">
+    <creator>NetworkX 3.4.2</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="7" title="weight_frac" type="double" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="name" type="string" />
+      <attribute id="1" title="openalex_name" type="string" />
+      <attribute id="2" title="institutions" type="string" />
+      <attribute id="3" title="countries" type="string" />
+      <attribute id="4" title="is_decom" type="boolean" />
+      <attribute id="5" title="lab" type="string" />
+      <attribute id="6" title="community" type="long" />
+    </attributes>
+    <nodes>
+      <node id="A5011076740" label="A5011076740">
+        <attvalues>
+          <attvalue for="0" value="Anderson Almeida Ferreira" />
+          <attvalue for="1" value="Anderson Almeida Ferreira" />
+          <attvalue for="2" value="Instituto de Física de São Carlos, Petrobras (Brazil), Union zur Förderung von Oel- und Proteinpflanzen e.V., Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto, Universidade Federal do Ceará, Universidade de São Paulo" />
+          <attvalue for="3" value="BR, DE" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="GAID" />
+          <attvalue for="6" value="4" />
+        </attvalues>
+      </node>
+      <node id="A5015475283" label="A5015475283">
+        <attvalues>
+          <attvalue for="0" value="Eduardo José da Silva Luz" />
+          <attvalue for="1" value="Eduardo Jose da Silva Luz" />
+          <attvalue for="2" value="Universidade Federal de Ouro Preto" />
+          <attvalue for="3" value="BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="CSI Lab" />
+          <attvalue for="6" value="0" />
+        </attvalues>
+      </node>
+      <node id="A5021300796" label="A5021300796">
+        <attvalues>
+          <attvalue for="0" value="Luiz Carlos Bambirra Torres" />
+          <attvalue for="1" value="Luiz C. B. Torres" />
+          <attvalue for="2" value="Centro Universitário de Belo Horizonte, ESIEE Paris, Paris-Est Sup, Union zur Förderung von Oel- und Proteinpflanzen e.V., Universidade Federal da Bahia, Universidade Federal de Juiz de Fora, Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto" />
+          <attvalue for="3" value="BR, DE, FR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="Sem laboratório" />
+          <attvalue for="6" value="5" />
+        </attvalues>
+      </node>
+      <node id="A5027728068" label="A5027728068">
+        <attvalues>
+          <attvalue for="0" value="Tiago Garcia de Senna Carneiro" />
+          <attvalue for="1" value="Tiago Garcia de Senna Carneiro" />
+          <attvalue for="2" value="Instituto Nacional de Pesquisas Espaciais, Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto, University of Luxembourg, University of Oxford" />
+          <attvalue for="3" value="BR, GB, LU" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="TerraLAB" />
+          <attvalue for="6" value="2" />
+        </attvalues>
+      </node>
+      <node id="A5061049872" label="A5061049872">
+        <attvalues>
+          <attvalue for="0" value="Rodrigo Geraldo Ribeiro" />
+          <attvalue for="1" value="Rodrigo Geraldo Ribeiro" />
+          <attvalue for="2" value="Consejo Nacional de Investigaciones Científicas y Técnicas, Union zur Förderung von Oel- und Proteinpflanzen e.V., Universidad Nacional de Córdoba, Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto, University of North Carolina at Chapel Hill" />
+          <attvalue for="3" value="AR, BR, DE, US" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="XR4GOOD" />
+          <attvalue for="6" value="1" />
+        </attvalues>
+      </node>
+      <node id="A5061250123" label="A5061250123">
+        <attvalues>
+          <attvalue for="0" value="Marco Antonio Moreira de Carvalho" />
+          <attvalue for="1" value="Marco Antonio Moreira Carvalho" />
+          <attvalue for="2" value="Universidade Federal de Ouro Preto" />
+          <attvalue for="3" value="BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="GOAL" />
+          <attvalue for="6" value="2" />
+        </attvalues>
+      </node>
+      <node id="A5102709148" label="A5102709148">
+        <attvalues>
+          <attvalue for="0" value="Guilherme Tavares de Assis" />
+          <attvalue for="1" value="Guilherme Tavares de Assis" />
+          <attvalue for="2" value="Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto" />
+          <attvalue for="3" value="BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="GAID" />
+          <attvalue for="6" value="4" />
+        </attvalues>
+      </node>
+      <node id="A5040077481" label="A5040077481">
+        <attvalues>
+          <attvalue for="0" value="Andrea Gomes Campos" />
+          <attvalue for="1" value="Andrea G. Campos Bianchi" />
+          <attvalue for="2" value="Fundação de Amparo à Pesquisa do Estado de São Paulo, Instituto de Física de São Carlos, Lawrence Berkeley National Laboratory, Universidade Federal de Ouro Preto, Universidade Federal de Viçosa, Universidade Federal do Ceará, Universidade de São Paulo, Vale Technological Institute" />
+          <attvalue for="3" value="BR, US" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="XR4GOOD" />
+          <attvalue for="6" value="1" />
+        </attvalues>
+      </node>
+      <node id="A5015109379" label="A5015109379">
+        <attvalues>
+          <attvalue for="0" value="Fernanda Sumika Hojo de Souza" />
+          <attvalue for="1" value="Fernanda Sumika Hojo de Souza" />
+          <attvalue for="2" value="Federal University of São João del-Rei, Fiocruz Minas, Fundação Oswaldo Cruz, Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto" />
+          <attvalue for="3" value="BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="LCAD" />
+          <attvalue for="6" value="3" />
+        </attvalues>
+      </node>
+      <node id="A5007189222" label="A5007189222">
+        <attvalues>
+          <attvalue for="0" value="Carlos Frederico M. C. Cavalcanti" />
+          <attvalue for="1" value="Carlos Frederico Marcelo da Cunha Cavalcanti" />
+          <attvalue for="2" value="Conselho Nacional de Desenvolvimento Científico e Tecnológico, Pontifícia Universidade Católica de Minas Gerais, Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto, University of Surrey" />
+          <attvalue for="3" value="BR, GB" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="KyptoLab" />
+          <attvalue for="6" value="1" />
+        </attvalues>
+      </node>
+      <node id="A5085041285" label="A5085041285">
+        <attvalues>
+          <attvalue for="0" value="Saul Emanuel Delabrida Silva" />
+          <attvalue for="1" value="Saul Emanuel Delabrida" />
+          <attvalue for="2" value="Universidade Federal de Ouro Preto, University of South Australia, Vale Technological Institute" />
+          <attvalue for="3" value="AU, BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="XR4GOOD" />
+          <attvalue for="6" value="1" />
+        </attvalues>
+      </node>
+      <node id="A5037057466" label="A5037057466">
+        <attvalues>
+          <attvalue for="0" value="Carlos Henrique Gomes Ferreira" />
+          <attvalue for="1" value="Carlos H. G. Ferreira" />
+          <attvalue for="2" value="Politecnico di Torino, Union zur Förderung von Oel- und Proteinpflanzen e.V., Universidade Federal da Bahia, Universidade Federal de Itajubá, Universidade Federal de Mato Grosso do Sul, Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto, Universidade de São Paulo" />
+          <attvalue for="3" value="BR, DE, IT" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="CSI Lab" />
+          <attvalue for="6" value="0" />
+        </attvalues>
+      </node>
+      <node id="A5058053632" label="A5058053632">
+        <attvalues>
+          <attvalue for="0" value="Vander Luis de Souza Freitas" />
+          <attvalue for="1" value="Vander L. S. Freitas" />
+          <attvalue for="2" value="Instituto Nacional de Pesquisas Espaciais, Universidade Federal de Ouro Preto, Universidade Federal de São Paulo" />
+          <attvalue for="3" value="BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="CSI Lab" />
+          <attvalue for="6" value="0" />
+        </attvalues>
+      </node>
+      <node id="A5015111666" label="A5015111666">
+        <attvalues>
+          <attvalue for="0" value="Gladston Juliano Prates Moreira" />
+          <attvalue for="1" value="Gladston Juliano Prates Moreira" />
+          <attvalue for="2" value="Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto, Universidade Federal dos Vales do Jequitinhonha e Mucuri" />
+          <attvalue for="3" value="BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="CSI Lab" />
+          <attvalue for="6" value="0" />
+        </attvalues>
+      </node>
+      <node id="A5011988914" label="A5011988914">
+        <attvalues>
+          <attvalue for="0" value="Guillermo Cámara Chávez" />
+          <attvalue for="1" value="Guillermo Cámara-Chávez" />
+          <attvalue for="2" value="Centre National de la Recherche Scientifique, Equipes Traitement de l'Information et Systèmes, Universidad Católica San Pablo, Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto, Universidade de São Paulo, École Nationale Supérieure de l'Électronique et de ses Applications" />
+          <attvalue for="3" value="BR, FR, PE" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="Sem laboratório" />
+          <attvalue for="6" value="0" />
+        </attvalues>
+      </node>
+      <node id="A5038369233" label="A5038369233">
+        <attvalues>
+          <attvalue for="0" value="Ivair Ramos Silva" />
+          <attvalue for="1" value="Ivair R. Silva" />
+          <attvalue for="2" value="Harvard Pilgrim Health Care, Harvard University, Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto" />
+          <attvalue for="3" value="BR, US" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="CSI Lab" />
+          <attvalue for="6" value="0" />
+        </attvalues>
+      </node>
+      <node id="A5015815998" label="A5015815998">
+        <attvalues>
+          <attvalue for="0" value="Euler Horta Marinho" />
+          <attvalue for="1" value="Euler Horta Marinho" />
+          <attvalue for="2" value="Union zur Förderung von Oel- und Proteinpflanzen e.V., Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto" />
+          <attvalue for="3" value="BR, DE" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="Sem laboratório" />
+          <attvalue for="6" value="6" />
+        </attvalues>
+      </node>
+      <node id="A5067556320" label="A5067556320">
+        <attvalues>
+          <attvalue for="0" value="Ricardo Augusto Rabelo Oliveira" />
+          <attvalue for="1" value="Ricardo Oliveira" />
+          <attvalue for="2" value="Colorado State University, Defense Advanced Research Projects Agency, Ellipsis, Equinor (Norway), Federal University of São João del-Rei, Instituto Superior Técnico, Universidade Federal de Goiás, Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto, Universidade Feevale, University of California System, University of California, Los Angeles, University of Colorado Denver, University of Minho, Vale Technological Institute" />
+          <attvalue for="3" value="BR, NO, PT, US" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="iMobilis" />
+          <attvalue for="6" value="1" />
+        </attvalues>
+      </node>
+      <node id="A5040197766" label="A5040197766">
+        <attvalues>
+          <attvalue for="0" value="Racyus Delano Garcia Pacífico" />
+          <attvalue for="1" value="Racyus D. G. Pacífico" />
+          <attvalue for="2" value="Instituto Federal do Sudeste de Minas Gerais, Rensselaer Polytechnic Institute, Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto, Universidade Federal de Viçosa" />
+          <attvalue for="3" value="BR, US" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="Sem laboratório" />
+          <attvalue for="6" value="7" />
+        </attvalues>
+      </node>
+      <node id="A5078466925" label="A5078466925">
+        <attvalues>
+          <attvalue for="0" value="Pablo Luiz Araújo Munhoz" />
+          <attvalue for="1" value="Pablo Luiz Araújo Munhoz" />
+          <attvalue for="2" value="Laboratoire Informatique d'Avignon, Universidade Federal Fluminense, Universidade Federal de Ouro Preto, Universidade Federal de Viçosa" />
+          <attvalue for="3" value="BR, FR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="GOAL" />
+          <attvalue for="6" value="8" />
+        </attvalues>
+      </node>
+      <node id="A5021912933" label="A5021912933">
+        <attvalues>
+          <attvalue for="0" value="Gustavo Peixoto Silva" />
+          <attvalue for="1" value="Gustavo Peixoto Silva" />
+          <attvalue for="2" value="Universidade Estadual de Campinas (UNICAMP), Universidade Federal de Ouro Preto" />
+          <attvalue for="3" value="BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="Sem laboratório" />
+          <attvalue for="6" value="9" />
+        </attvalues>
+      </node>
+      <node id="A5068098943" label="A5068098943">
+        <attvalues>
+          <attvalue for="0" value="Jadson Castro Gertrudes" />
+          <attvalue for="1" value="Jadson Castro Gertrudes" />
+          <attvalue for="2" value="Universidade Federal de Ouro Preto, Universidade de São Paulo" />
+          <attvalue for="3" value="BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="CSI Lab" />
+          <attvalue for="6" value="0" />
+        </attvalues>
+      </node>
+      <node id="A5084081999" label="A5084081999">
+        <attvalues>
+          <attvalue for="0" value="Valéria de Carvalho Santos" />
+          <attvalue for="1" value="Valéria de Carvalho Santos" />
+          <attvalue for="2" value="Universidade Federal de Ouro Preto, Universidade de São Paulo" />
+          <attvalue for="3" value="BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="CSI Lab" />
+          <attvalue for="6" value="0" />
+        </attvalues>
+      </node>
+      <node id="A5063286267" label="A5063286267">
+        <attvalues>
+          <attvalue for="0" value="Aline Norberta de Brito" />
+          <attvalue for="1" value="Aline Brito" />
+          <attvalue for="2" value="Pontifícia Universidade Católica de Minas Gerais, Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto" />
+          <attvalue for="3" value="BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="XR4GOOD" />
+          <attvalue for="6" value="10" />
+        </attvalues>
+      </node>
+      <node id="A5036221107" label="A5036221107">
+        <attvalues>
+          <attvalue for="0" value="Joubert de Castro Lima" />
+          <attvalue for="1" value="Joubert de Castro Lima" />
+          <attvalue for="2" value="Instituto Tecnológico de Aeronáutica, NOAA National Centers for Coastal Ocean Science, Universidade Federal de Ouro Preto" />
+          <attvalue for="3" value="BR, US" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="Sem laboratório" />
+          <attvalue for="6" value="2" />
+        </attvalues>
+      </node>
+      <node id="A5037450766" label="A5037450766">
+        <attvalues>
+          <attvalue for="0" value="Fernando Cortez Sica" />
+          <attvalue for="1" value="Fernando Cortez Sica" />
+          <attvalue for="2" value="Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto" />
+          <attvalue for="3" value="BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="Sem laboratório" />
+          <attvalue for="6" value="11" />
+        </attvalues>
+      </node>
+      <node id="A5080360895" label="A5080360895">
+        <attvalues>
+          <attvalue for="0" value="José Romildo Malaquias" />
+          <attvalue for="1" value="José Romildo Malaquias" />
+          <attvalue for="2" value="Instituto Tecnológico de Aeronáutica, Universidade Federal de Ouro Preto, Universidade Federal de Uberlândia" />
+          <attvalue for="3" value="BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="Sem laboratório" />
+          <attvalue for="6" value="12" />
+        </attvalues>
+      </node>
+      <node id="A5085777231" label="A5085777231">
+        <attvalues>
+          <attvalue for="0" value="Reinaldo Silva Fortes" />
+          <attvalue for="1" value="Reinaldo Silva Fortes" />
+          <attvalue for="2" value="Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto" />
+          <attvalue for="3" value="BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="XR4GOOD" />
+          <attvalue for="6" value="1" />
+        </attvalues>
+      </node>
+      <node id="A5069707894" label="A5069707894">
+        <attvalues>
+          <attvalue for="0" value="Puca Huachi Vaz Penna" />
+          <attvalue for="1" value="Puca Huachi Vaz Penna" />
+          <attvalue for="2" value="Universidade Federal Fluminense, Universidade Federal de Ouro Preto" />
+          <attvalue for="3" value="BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="GOAL" />
+          <attvalue for="6" value="13" />
+        </attvalues>
+      </node>
+      <node id="A5076119699" label="A5076119699">
+        <attvalues>
+          <attvalue for="0" value="Daniel Ludovico Guidoni" />
+          <attvalue for="1" value="Daniel L. Guidoni" />
+          <attvalue for="2" value="Brock University, Federal University of São João del-Rei, Universidade Estadual de Campinas (UNICAMP), Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto, University of Coimbra, University of Ottawa" />
+          <attvalue for="3" value="BR, CA, PT" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="LCAD" />
+          <attvalue for="6" value="3" />
+        </attvalues>
+      </node>
+      <node id="A5055102966" label="A5055102966">
+        <attvalues>
+          <attvalue for="0" value="Rodrigo César Pedrosa Silva" />
+          <attvalue for="1" value="Rodrigo Silva" />
+          <attvalue for="2" value="Agencia Regional para o Desenvolvimento da Investigacao Tecnologia e Inovacao, Fundação Oswaldo Cruz, Hospital do Servidor Público Estadual, Instituto de Tecnologia em Imunobiológicos, McGill University, National Space Grant Alliance, Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto, Universidade Federal de São Paulo, Universidade da Madeira, Universidade do Porto, University of Maryland, College Park" />
+          <attvalue for="3" value="BR, CA, PT, US" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="CSI Lab" />
+          <attvalue for="6" value="0" />
+        </attvalues>
+      </node>
+      <node id="A5100363287" label="A5100363287">
+        <attvalues>
+          <attvalue for="0" value="Pedro Henrique Lopes Silva" />
+          <attvalue for="1" value="Pedro Silva" />
+          <attvalue for="2" value="Fondazione Salvatore Maugeri, Hospital de São José, Instituto Federal de Educação Ciência e Tecnologia da Paraíba, Unidade Local de Saúde de São José, Universidade Federal de Minas Gerais, Universidade Federal de Ouro Preto, Universidade Federal do Rio Grande do Norte" />
+          <attvalue for="3" value="BR, IT, PT" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="CSI Lab" />
+          <attvalue for="6" value="0" />
+        </attvalues>
+      </node>
+      <node id="A5089291101" label="A5089291101">
+        <attvalues>
+          <attvalue for="0" value="Rafael Alves Bonfim de Queiroz" />
+          <attvalue for="1" value="Rafael Alves Bonfim de Queiroz" />
+          <attvalue for="2" value="Instituto Nacional de Ciência e Tecnologia em Medicina Assistida por Computação Científica, Laboratório Nacional de Computação Científica, Universidade Estadual Paulista (Unesp), Universidade Federal de Juiz de Fora, Universidade Federal de Ouro Preto, Universidade Federal dos Vales do Jequitinhonha e Mucuri, Universidade de São Paulo" />
+          <attvalue for="3" value="BR" />
+          <attvalue for="4" value="true" />
+          <attvalue for="5" value="LCAD" />
+          <attvalue for="6" value="0" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="A5011076740" target="A5102709148" id="0" weight="6">
+        <attvalues>
+          <attvalue for="7" value="1.9" />
+        </attvalues>
+      </edge>
+      <edge source="A5011076740" target="A5015111666" id="1" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5011076740" target="A5015475283" id="2" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5011076740" target="A5085777231" id="3" weight="2">
+        <attvalues>
+          <attvalue for="7" value="0.8333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5015475283" target="A5015111666" id="4" weight="58">
+        <attvalues>
+          <attvalue for="7" value="16.634523809523806" />
+        </attvalues>
+      </edge>
+      <edge source="A5015475283" target="A5040077481" id="5" weight="5">
+        <attvalues>
+          <attvalue for="7" value="0.6861111111111111" />
+        </attvalues>
+      </edge>
+      <edge source="A5015475283" target="A5100363287" id="6" weight="25">
+        <attvalues>
+          <attvalue for="7" value="6.183333333333334" />
+        </attvalues>
+      </edge>
+      <edge source="A5015475283" target="A5011988914" id="7" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5015475283" target="A5055102966" id="8" weight="5">
+        <attvalues>
+          <attvalue for="7" value="1.15" />
+        </attvalues>
+      </edge>
+      <edge source="A5015475283" target="A5067556320" id="9" weight="3">
+        <attvalues>
+          <attvalue for="7" value="0.75" />
+        </attvalues>
+      </edge>
+      <edge source="A5015475283" target="A5085041285" id="10" weight="2">
+        <attvalues>
+          <attvalue for="7" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="A5015475283" target="A5058053632" id="11" weight="16">
+        <attvalues>
+          <attvalue for="7" value="4.092857142857143" />
+        </attvalues>
+      </edge>
+      <edge source="A5015475283" target="A5068098943" id="12" weight="4">
+        <attvalues>
+          <attvalue for="7" value="0.8" />
+        </attvalues>
+      </edge>
+      <edge source="A5015475283" target="A5084081999" id="13" weight="4">
+        <attvalues>
+          <attvalue for="7" value="1.7333333333333332" />
+        </attvalues>
+      </edge>
+      <edge source="A5015475283" target="A5089291101" id="14" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="A5015475283" target="A5038369233" id="15" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="A5027728068" target="A5036221107" id="16" weight="5">
+        <attvalues>
+          <attvalue for="7" value="1.5333333333333332" />
+        </attvalues>
+      </edge>
+      <edge source="A5061049872" target="A5085777231" id="17" weight="2">
+        <attvalues>
+          <attvalue for="7" value="0.8333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5061049872" target="A5084081999" id="18" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5061250123" target="A5036221107" id="19" weight="6">
+        <attvalues>
+          <attvalue for="7" value="2.590909090909091" />
+        </attvalues>
+      </edge>
+      <edge source="A5061250123" target="A5085041285" id="20" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.09090909090909091" />
+        </attvalues>
+      </edge>
+      <edge source="A5040077481" target="A5015111666" id="21" weight="3">
+        <attvalues>
+          <attvalue for="7" value="0.46785714285714286" />
+        </attvalues>
+      </edge>
+      <edge source="A5040077481" target="A5067556320" id="22" weight="19">
+        <attvalues>
+          <attvalue for="7" value="4.561904761904763" />
+        </attvalues>
+      </edge>
+      <edge source="A5040077481" target="A5085041285" id="23" weight="18">
+        <attvalues>
+          <attvalue for="7" value="4.296428571428572" />
+        </attvalues>
+      </edge>
+      <edge source="A5040077481" target="A5100363287" id="24" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="A5040077481" target="A5068098943" id="25" weight="3">
+        <attvalues>
+          <attvalue for="7" value="0.4583333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5040077481" target="A5085777231" id="26" weight="3">
+        <attvalues>
+          <attvalue for="7" value="0.4583333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5040077481" target="A5089291101" id="27" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="A5040077481" target="A5055102966" id="28" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="A5015109379" target="A5007189222" id="29" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5015109379" target="A5076119699" id="30" weight="49">
+        <attvalues>
+          <attvalue for="7" value="13.577380952380953" />
+        </attvalues>
+      </edge>
+      <edge source="A5015109379" target="A5058053632" id="31" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5007189222" target="A5067556320" id="32" weight="18">
+        <attvalues>
+          <attvalue for="7" value="5.616666666666666" />
+        </attvalues>
+      </edge>
+      <edge source="A5085041285" target="A5067556320" id="33" weight="30">
+        <attvalues>
+          <attvalue for="7" value="9.502380952380953" />
+        </attvalues>
+      </edge>
+      <edge source="A5085041285" target="A5068098943" id="34" weight="3">
+        <attvalues>
+          <attvalue for="7" value="0.4583333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5085041285" target="A5085777231" id="35" weight="10">
+        <attvalues>
+          <attvalue for="7" value="2.0159090909090907" />
+        </attvalues>
+      </edge>
+      <edge source="A5085041285" target="A5076119699" id="36" weight="2">
+        <attvalues>
+          <attvalue for="7" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="A5085041285" target="A5036221107" id="37" weight="2">
+        <attvalues>
+          <attvalue for="7" value="0.4242424242424242" />
+        </attvalues>
+      </edge>
+      <edge source="A5037057466" target="A5015111666" id="38" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5058053632" target="A5076119699" id="39" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5058053632" target="A5068098943" id="40" weight="3">
+        <attvalues>
+          <attvalue for="7" value="0.6000000000000001" />
+        </attvalues>
+      </edge>
+      <edge source="A5058053632" target="A5100363287" id="41" weight="4">
+        <attvalues>
+          <attvalue for="7" value="0.8500000000000001" />
+        </attvalues>
+      </edge>
+      <edge source="A5058053632" target="A5015111666" id="42" weight="14">
+        <attvalues>
+          <attvalue for="7" value="3.6095238095238096" />
+        </attvalues>
+      </edge>
+      <edge source="A5058053632" target="A5055102966" id="43" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="A5058053632" target="A5038369233" id="44" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="A5015111666" target="A5100363287" id="45" weight="23">
+        <attvalues>
+          <attvalue for="7" value="5.7" />
+        </attvalues>
+      </edge>
+      <edge source="A5015111666" target="A5055102966" id="46" weight="5">
+        <attvalues>
+          <attvalue for="7" value="1.15" />
+        </attvalues>
+      </edge>
+      <edge source="A5015111666" target="A5084081999" id="47" weight="3">
+        <attvalues>
+          <attvalue for="7" value="0.7333333333333334" />
+        </attvalues>
+      </edge>
+      <edge source="A5015111666" target="A5068098943" id="48" weight="2">
+        <attvalues>
+          <attvalue for="7" value="0.4" />
+        </attvalues>
+      </edge>
+      <edge source="A5015111666" target="A5089291101" id="49" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.25" />
+        </attvalues>
+      </edge>
+      <edge source="A5015111666" target="A5038369233" id="50" weight="3">
+        <attvalues>
+          <attvalue for="7" value="1.25" />
+        </attvalues>
+      </edge>
+      <edge source="A5011988914" target="A5100363287" id="51" weight="2">
+        <attvalues>
+          <attvalue for="7" value="1.0" />
+        </attvalues>
+      </edge>
+      <edge source="A5068098943" target="A5085777231" id="52" weight="3">
+        <attvalues>
+          <attvalue for="7" value="0.4583333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5068098943" target="A5100363287" id="53" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="A5084081999" target="A5100363287" id="54" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.2" />
+        </attvalues>
+      </edge>
+      <edge source="A5084081999" target="A5085777231" id="55" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.3333333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5036221107" target="A5085777231" id="56" weight="1">
+        <attvalues>
+          <attvalue for="7" value="0.5" />
+        </attvalues>
+      </edge>
+      <edge source="A5085777231" target="A5100363287" id="57" weight="2">
+        <attvalues>
+          <attvalue for="7" value="0.5833333333333333" />
+        </attvalues>
+      </edge>
+      <edge source="A5055102966" target="A5100363287" id="58" weight="5">
+        <attvalues>
+          <attvalue for="7" value="1.45" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
